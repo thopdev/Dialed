@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <PackageReference Include="bunit" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" VersionOverride="10.0.15" />
     <PackageReference Include="Microsoft.Extensions.Localization" />
   </ItemGroup>
 
