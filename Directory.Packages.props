@@ -64,7 +64,7 @@
 
   <ItemGroup Label="Key Vault: JWT signing with a Key Vault key and managed identity, #30">
     <PackageVersion Include="Azure.Identity" Version="1.21.0" />
-    <PackageVersion Include="Azure.Security.KeyVault.Keys" Version="4.10.2" />
+    <PackageVersion Include="Azure.Security.KeyVault.Keys" Version="4.11.0" />
   </ItemGroup>
 
   <ItemGroup Label="Blob Storage: photos with user delegation SAS and managed identity, #68">
